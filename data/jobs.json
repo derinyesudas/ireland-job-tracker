@@ -1000,7 +1000,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -1313,7 +1313,7 @@
   "company_site": "https://jobs.citi.com/location/dublin-jobs/287/2963597-7521314-7778677-2964574/4",
   "first_seen": "2026-10-22T14:58:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -1471,7 +1471,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-19T22:20:49+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -1971,7 +1971,9 @@
   "crack_it": {
    "family": "Fund admin / asset servicing",
    "years": null
-  }
+  },
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "e1c6e00258c72a46",
@@ -2031,7 +2033,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -2426,7 +2428,7 @@
   "company_site": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick",
   "first_seen": "2026-11-11T18:56:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -2504,7 +2506,7 @@
   "company_site": "https://careers.usbank.com/global/en/",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -2577,7 +2579,7 @@
   "company_site": "https://www.centralbank.ie/careers",
   "first_seen": "2026-09-04T11:19:10+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -3197,7 +3199,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-10-13T18:24:53+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -3358,7 +3360,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -3428,7 +3430,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -3821,7 +3823,7 @@
   "company_site": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -4210,7 +4212,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-05T11:49:51+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -4491,7 +4493,7 @@
   "company_site": "https://jobs.citi.com/location/dublin-jobs/287/2963597-7521314-7778677-2964574/4",
   "first_seen": "2026-09-24T09:38:16+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -4879,7 +4881,7 @@
   "company_site": "https://jobs.aib.ie/go/Search-All-Jobs/3834700/",
   "first_seen": "2026-10-22T21:55:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -4957,7 +4959,7 @@
   "company_site": "https://www.cscglobal.com/service/careers/",
   "first_seen": "2026-11-26T13:10:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -5101,7 +5103,7 @@
   "company_site": "https://life-careers.com/irishlife/go/All-Jobs/3805301/",
   "first_seen": "2026-09-02T04:08:24+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -5581,7 +5583,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-09-02T03:59:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -6592,7 +6594,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "0128bce09274e723",
@@ -6727,7 +6731,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-10T18:49:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -6795,7 +6799,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -6944,7 +6948,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -7310,7 +7314,7 @@
   "company_site": "https://maples.com/en/careers",
   "first_seen": "2026-10-03T15:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -7785,7 +7789,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -7871,7 +7875,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "e55e7f652549d9eb",
@@ -8473,7 +8479,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-20T10:46:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -8546,7 +8552,7 @@
   "company_site": "https://careers.jpmorgan.com/global/en/students",
   "first_seen": "2026-11-25T12:00:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -9154,7 +9160,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-20T10:46:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -9307,7 +9313,7 @@
   "company_site": "",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2423",
    "matched_title": "Data Analyst",
@@ -9385,7 +9391,7 @@
   "company_site": "https://www.centralbank.ie/careers",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -9455,7 +9461,7 @@
   "company_site": "https://www.dalatahotelgroup.com/careers",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -10017,7 +10023,7 @@
   "company": "Maples Group",
   "location": "Dublin Internship Programme",
   "url": "https://maples.com/careers/students-and-graduates/internships/dublin-internship-programme",
-  "description": "Skip to content Careers\nEarly Careers Programmes\nDublin Internship Programme\nCareers\nGlobal Experience,\nGained Locally\nInternship Programme\nThe Maples Group’s Internship Programme provides interns with the opportunity to see what it is really like to work in a global law firm. During their time with us, interns will be involved in legal work, including meetings, drafting and research. They will also have the chance to meet trainees, solicitors and partners across all practice areas. We are committed to making sure that interns receive excellent training and develop their skills. Of course, they also get to enjoy the social side of life, with many events and activities which allow them to connect with other interns and the entire firm.\nThe programme runs for four weeks during the month of June each year. You will primarily be based in our Dublin office, however, you will be involved with international transactions, clients and advice. The programme includes a mix of training; department, committee and global talks; various workshops, Q&A sessions and a number of social activities to ensure a holistic experience for all our interns.\nOur Internship Programme is the foundation of our Traineeship Programme as it allows us to identify our future Trainees. The Internship Programme is the first step in your career with the Maples Group and gives you the opportunity to experience life here with us. We are committed to developing the future generation of lawyers. If shaping the future of law is something that you would like to be a part of, apply for our programme today!\nGlobal Secondments\nJurisdictions\nOffices Worldwide\nGlobal Staff\n0 +\nThe Maples Group's Internship Programme provides interns with the opportunity to see what it is really like to work in a global law firm. During their time with us, interns will be involved in legal work, including meetings, drafting and research. They will also have the chance to meet trainees, solicitors and partners across all practice areas. We are committed to making sure that interns receive excellent training and develop their skills. Of course, they also get to enjoy the social side of life, with many events and activities which allow them to connect with other interns and the entire firm.\nDeirdre McIlvenna & Will Fogarty\nPartners & Early Careers Partners\nThere are a number of benefits for those participating in our Internship Programme including:\nPaid Internship\nGuaranteed traineeship interview\nTrainee buddy from day one\nDaily interaction with Partners\nFull induction & training programme\nOn-the-job training\nTeam & individual projects\nInvaluable insight into a global organisation\nOpportunity to build relationships & network across the firm\nDepartment interest taken into account\nFeedback & Support\nGreat social events\nBursary Scheme\nNext Steps\nEligibility\nHere at the Maples Group, we want to ensure a diverse pool of candidates each year and we therefore welcome applications from any candidate who has completed at least two years of an undergraduate or graduate degree in any discipline. Postgraduate students or those who have completed their studies are also encouraged to apply, including those who have work experience and have already completed FE1 exams.\nShould you have any queries, please get in touch by emailing [email protected]\nHow to apply\nApplications will be open on Tuesday 1 December 2026 until midnight on Tuesday 9 February 2027.\nAll interviews will take place on a video conferencing call to ensure ease of accessibility for all of our candidates.\nAs an employer who is dedicated to creating a more diverse workplace we want to ensure that all bias is removed from our recruitment processes. We care only about recruiting the best people, regardless of background or personal circumstances.\nIn addition to our blind screening approach, our Early Careers Recruitment Committee have all completed comprehensive unconscious bias training.\nI thoroughly enjoyed my internship experience. I received so much hands on experience which can be used during a future traineeship. The firm's priority to invest in employees and develop their talent into the best experience as well as fostering strong learning highlights the important of employee personal and professional growth.\nKate Fallon\nEmployment Intern\nJoin us at the Career Fairs\nWe are looking forward to attending various career fairs over the coming months. Representatives from the Maples Group will be on hand to answer any questions and provide further details on our Early Careers Programmes.\nThe thing I most enjoyed about the Maples Group has been the collegial and collaborative environment within the firm. I was thoroughly impressed with how approachable and helpful my supervising partners, trainee buddy, and the entire Maples team were over the past month.\nI found both the individual and group assignments very engaging, and I felt they gave me a great opportunity to learn more about the work and services of the Maples Group. It also gave me the opportunity to approach people within the firm and to get to know my fellow interns.\nOver the course of this internship, I found that the Maples Group’s core values are truly an integral part of the firm’s culture. In particular, I found the emphasis on teamwork and communication was evident throughout the firm at every level.\nI was really impressed that every person I worked with, including trainees, associates, HR professionals, and partners always made the time to help with whatever question or issue I had.\nMolly Kearns\nFIMG Intern\nPeople\nServices Legal Services\nFiduciary Services\nFund Services\nEntity Formation & Management Services\nRegulatory & Compliance\nSpecialty Services\nAll Services\nLocations\nKnowledge\nNews\nMore Client Platforms\nBlog\nWebcasts\nPodcasts\nESG\nCSR",
+  "description": "Skip to content Careers\nEarly Careers Programmes\nDublin Internship Programme\nCareers\nGlobal Experience,\nGained Locally\nInternship Programme\nThe Maples Group’s Internship Programme provides interns with the opportunity to see what it is really like to work in a global law firm. During their time with us, interns will be involved in legal work, including meetings, drafting and research. They will also have the chance to meet trainees, solicitors and partners across all practice areas. We are committed to making sure that interns receive excellent training and develop their skills. Of course, they also get to enjoy the social side of life, with many events and activities which allow them to connect with other interns and the entire firm.\nThe programme runs for four weeks during the month of June each year. You will primarily be based in our Dublin office, however, you will be involved with international transactions, clients and advice. The programme includes a mix of training; department, committee and global talks; various workshops, Q&A sessions and a number of social activities to ensure a holistic experience for all our interns.\nOur Internship Programme is the foundation of our Traineeship Programme as it allows us to identify our future Trainees. The Internship Programme is the first step in your career with the Maples Group and gives you the opportunity to experience life here with us. We are committed to developing the future generation of lawyers. If shaping the future of law is something that you would like to be a part of, apply for our programme today!\nGlobal Secondments\nJurisdictions\nOffices Worldwide\nGlobal Staff\n0 +\nThe Maples Group's Internship Programme provides interns with the opportunity to see what it is really like to work in a global law firm. During their time with us, interns will be involved in legal work, including meetings, drafting and research. They will also have the chance to meet trainees, solicitors and partners across all practice areas. We are committed to making sure that interns receive excellent training and develop their skills. Of course, they also get to enjoy the social side of life, with many events and activities which allow them to connect with other interns and the entire firm.\nDeirdre McIlvenna & Will Fogarty\nPartners & Early Careers Partners\nThere are a number of benefits for those participating in our Internship Programme including:\nPaid Internship\nGuaranteed traineeship interview\nTrainee buddy from day one\nDaily interaction with Partners\nFull induction & training programme\nOn-the-job training\nTeam & individual projects\nInvaluable insight into a global organisation\nOpportunity to build relationships & network across the firm\nDepartment interest taken into account\nFeedback & Support\nGreat social events\nBursary Scheme\nNext Steps\nEligibility\nHere at the Maples Group, we want to ensure a diverse pool of candidates each year and we therefore welcome applications from any candidate who has completed at least two years of an undergraduate or graduate degree in any discipline. Postgraduate students or those who have completed their studies are also encouraged to apply, including those who have work experience and have already completed FE1 exams.\nShould you have any queries, please get in touch by emailing [email protected]\nHow to apply\nApplications will be open on Tuesday 1 December 2026 until midnight on Tuesday 9 February 2027.\nAll interviews will take place on a video conferencing call to ensure ease of accessibility for all of our candidates.\nAs an employer who is dedicated to creating a more diverse workplace we want to ensure that all bias is removed from our recruitment processes. We care only about recruiting the best people, regardless of background or personal circumstances.\nIn addition to our blind screening approach, our Early Careers Recruitment Committee have all completed comprehensive unconscious bias training.\nApply Now →\nI thoroughly enjoyed my internship experience. I received so much hands on experience which can be used during a future traineeship. The firm's priority to invest in employees and develop their talent into the best experience as well as fostering strong learning highlights the important of employee personal and professional growth.\nKate Fallon\nEmployment Intern\nJoin us at the Career Fairs\nWe are looking forward to attending various career fairs over the coming months. Representatives from the Maples Group will be on hand to answer any questions and provide further details on our Early Careers Programmes.\nThe thing I most enjoyed about the Maples Group has been the collegial and collaborative environment within the firm. I was thoroughly impressed with how approachable and helpful my supervising partners, trainee buddy, and the entire Maples team were over the past month.\nI found both the individual and group assignments very engaging, and I felt they gave me a great opportunity to learn more about the work and services of the Maples Group. It also gave me the opportunity to approach people within the firm and to get to know my fellow interns.\nOver the course of this internship, I found that the Maples Group’s core values are truly an integral part of the firm’s culture. In particular, I found the emphasis on teamwork and communication was evident throughout the firm at every level.\nI was really impressed that every person I worked with, including trainees, associates, HR professionals, and partners always made the time to help with whatever question or issue I had.\nMolly Kearns\nFIMG Intern\nPeople\nServices Legal Services\nFiduciary Services\nFund Services\nEntity Formation & Management Services\nRegulatory & Compliance\nSpecialty Services\nAll Services\nLocations\nKnowledge\nNews\nMore Client Platforms\nBlog\nWebcasts\nPodcasts\nESG\nCSR",
   "posted_at": "",
   "source": "sitemap",
   "department": "",
@@ -10064,7 +10070,7 @@
   "company_site": "https://maples.com/en/careers",
   "first_seen": "2026-10-03T15:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -10217,7 +10223,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-10-13T22:53:05+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -10549,6 +10555,74 @@
   "crack_it": null,
   "closed": true,
   "closed_at": "2026-11-18T00:31:29+00:00"
+ },
+ {
+  "id": "a48fe077870c96fa",
+  "title": "Summer Internship 2029 Training Contract",
+  "company": "Addleshaw Goddard Ireland",
+  "location": "Dublin Dublin County Dublin Ireland",
+  "url": "https://joinus.addleshawgoddard.com/jobs/2027-summer-internship-2029-training-contract-dublin-dublin-county-dublin-ireland",
+  "description": "",
+  "posted_at": "",
+  "source": "sitemap",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": null,
+  "permit_route": null,
+  "score": 64,
+  "band": "strong",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 28,
+    "note": "'summer internship' — MSc Business Analytics (UCC, Sept 2026) - built the Live Alert Console in Power BI, regression and time-series forecasting in R, Advanced Excel certified at 100%"
+   },
+   {
+    "label": "Early careers",
+    "points": 20,
+    "note": "Flagged as internship"
+   },
+   {
+    "label": "Tools you have",
+    "points": 0,
+    "note": "Names none of the tools you actually use"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 10,
+    "note": "Dublin"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 6,
+    "note": "Issued 1 employment permit(s) this year"
+   }
+  ],
+  "sponsor_tier": 3,
+  "permits": 1,
+  "company_site": "https://www.addleshawgoddard.com/en/careers/",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "student",
+    "detail": "internship or placement for students",
+    "quote": "Summer Internship 2029 Training Contract"
+   }
+  ],
+  "eligibility_flags": [],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
  },
  {
   "id": "95b1af7b3e8aa1e7",
@@ -11576,7 +11650,7 @@
   "company_site": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick",
   "first_seen": "2026-11-16T17:06:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -11724,7 +11798,7 @@
   "company_site": "https://www.fenergo.com/careers",
   "first_seen": "2026-09-21T16:49:09+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -11802,7 +11876,7 @@
   "company_site": "https://careers.stryker.com/",
   "first_seen": "2026-09-23T18:52:47+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -12103,7 +12177,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -12402,7 +12476,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -12475,7 +12549,7 @@
   "company_site": "https://www.crowe.ie/careers/",
   "first_seen": "2026-09-11T01:50:24+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -12872,7 +12946,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-13T11:08:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -13084,7 +13158,7 @@
   "company_site": "https://jobs.aib.ie/go/Search-All-Jobs/3834700/",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -13873,7 +13947,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-26T22:26:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -14013,7 +14087,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-10-03T11:58:35+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -14448,7 +14522,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -14546,7 +14620,9 @@
   "crack_it": {
    "family": "Customer operations",
    "years": null
-  }
+  },
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "5cc074c64d90b0cb",
@@ -14678,7 +14754,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -14820,7 +14896,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-11-27T14:16:52+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -14959,7 +15035,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -15029,7 +15105,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -15104,7 +15180,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -15179,7 +15255,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -16782,7 +16858,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-09T10:40:38+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -17389,7 +17465,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -18451,7 +18527,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -18521,7 +18597,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-11-13T18:46:39+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -18831,7 +18907,7 @@
   "company_site": "",
   "first_seen": "2026-11-26T13:10:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -19372,7 +19448,7 @@
   "company_site": "https://careers.statestreet.com/global/en/search-results",
   "first_seen": "2026-11-10T18:49:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -20074,7 +20150,7 @@
   "company_site": "",
   "first_seen": "2026-11-19T13:43:23+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "flagged",
   "eligibility_reasons": [],
@@ -20306,7 +20382,7 @@
   "company_site": "",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -21179,7 +21255,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T11:08:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "flagged",
   "eligibility_reasons": [],
@@ -21334,7 +21410,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-14T11:12:02+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -21624,7 +21700,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "flagged",
   "eligibility_reasons": [],
@@ -21767,7 +21843,7 @@
   "company_site": "https://davies-group.com/careers/",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -22479,7 +22555,7 @@
   "company_site": "https://bdoireland.pinpointhq.com/",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -23390,7 +23466,7 @@
   "company_site": "https://www.ergogroup.ie/careers/",
   "first_seen": "2026-11-06T15:10:06+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -23956,7 +24032,7 @@
   "company_site": "https://careers.marsh.com/global/en/mercer-search",
   "first_seen": "2026-11-26T13:10:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -24886,7 +24962,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -25194,7 +25270,7 @@
   "company_site": "https://www.candidatemanager.net/cm/p/pJobs.aspx?mid=YGTGTU&sid=YCXAZF",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -26083,7 +26159,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-10-29T17:36:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -26776,7 +26852,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-30T09:55:18+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -27407,7 +27483,7 @@
   "company_site": "https://life-careers.com/search-jobs",
   "first_seen": "2026-11-12T14:57:34+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -27649,7 +27725,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-11-23T11:25:27+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "flagged",
   "eligibility_reasons": [],
@@ -27985,7 +28061,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -28804,7 +28880,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-26T22:26:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -31696,7 +31772,7 @@
   "company_site": "https://www.auxilion.com/careers/",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -32463,7 +32539,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-14T11:12:02+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -32602,7 +32678,7 @@
   "company_site": "https://cantorfitzgerald.ie/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -32750,7 +32826,7 @@
   "company_site": "https://maples.com/en/careers",
   "first_seen": "2026-10-03T15:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -33195,7 +33271,7 @@
   "company_site": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick",
   "first_seen": "2026-11-06T15:10:06+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -33483,7 +33559,7 @@
   "company_site": "https://kpmg.com/ie/en/careers/graduate.html",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -33556,7 +33632,7 @@
   "company_site": "https://www.dalatahotelgroup.com/careers",
   "first_seen": "2026-09-11T01:50:24+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -36911,7 +36987,7 @@
   "company_site": "",
   "first_seen": "2026-11-25T02:45:20+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -36995,7 +37071,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -37142,7 +37218,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -37512,7 +37588,7 @@
   "company_site": "https://careers.stryker.com/",
   "first_seen": "2026-10-15T19:13:32+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -37825,7 +37901,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -37893,7 +37969,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -37966,7 +38042,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -38581,7 +38657,7 @@
   "company_site": "https://careers.usbank.com/global/en/",
   "first_seen": "2026-11-16T07:05:52+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -38735,7 +38811,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -38803,7 +38879,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -38971,7 +39047,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -40012,7 +40088,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -40183,7 +40259,9 @@
   ],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "c8463006e5bb8e73",
@@ -40456,7 +40534,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-11-05T11:49:51+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -41139,7 +41217,7 @@
   "company_site": "",
   "first_seen": "2026-11-25T02:45:20+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -41511,7 +41589,7 @@
   "company_site": "https://careers.marsh.com/global/en/mercer-search",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -41519,6 +41597,79 @@
     "code": "field",
     "detail": "tax or investment role",
     "quote": "Analyst, Sustainable Investment Implementation"
+   }
+  ],
+  "eligibility_flags": [],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
+ },
+ {
+  "id": "7c8076d792df52ca",
+  "title": "Test Lab Technician",
+  "company": "Stryker Ireland",
+  "location": "Cork, Ireland",
+  "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Cork-Ireland/Test-Lab-Technician_R578837",
+  "description": "Work Flexibility: Onsite \n \n The Test Lab Technician performs testing on medical device products and components using automated, semi-automated and manual methods.  Follows test request protocols and reports through mainly written but also verbally on the results of the tests.  Evaluates variable data and can understand and articulate attributes of product and component performance.  \n\n Location: Carrigtwohill, Cork \n Employment type: Permanent \n Day shift \n \n\n What you will do: \n Provide support to R&D, AO and GQO on the development and verification testing of new and existing products.\n Develops and coordinates inspection and testing procedures for prototypes, components and products.\n Formulates test guidelines and procedures and may recommend revisions of specifications where necessary.\n Set up and perform routine to non-routine experiments of moderate scope which comply with FDA requirements and appropriate engineering standards.\n Will extract and process test data/findings into both formal written and verbal reports which comply with FDA requirements and appropriate engineering standards.\n Assists in designing, installing and maintaining process sampling systems, procedures, statistical techniques, testing mechanisms, equipment and fixtures.\n Will be required to comply with documentation procedures and maintain test laboratory housekeeping standards to the highest level.\n Will coordinate with facilities and assist in the maintenance of test equipment and test lab fixtures and fittings.\n Provide guidance to Co op/Intern on testing methods.\n \n What you will need: \n Certificate in an Engineering discipline or relevant experience is beneficial\n Must have the ability to work with and assemble small objects and component parts.\n Must have very good visual acuity and demonstrate fine motor skills.\n Must be able to observe and correct minute inconsistencies (e.g. in the printed word, product appearance, etc.).\n Must be able to complete detailed documentation accurately.\n Must be able to analyze and correct complex testing and/or systems issues of a broad scope using independent judgment.\n Excellent analytical skills.\n Excellent interpersonal skills.  \n Advanced computer hardware/software skills.\n Demonstrated mechanical/electrical problem solving skills.\n Ability to read and understand complex engineering drawings.\n Must have the ability to work with and assemble small objects and component parts.\n Must have very good visual acuity and demonstrate fine motor skills.\n Must be able to observe and correct minute inconsistencies (e.g. in the printed word, product appearance, etc.).\n Must be able to complete detailed documentation accurately.\n Must be able to analyze and correct complex testing and/or systems issues of a broad scope using independent judgment.\n Excellent analytical skills.\n Excellent interpersonal skills.  \n Advanced computer hardware/software skills.\n Demonstrated mechanical/electrical problem solving skills.\n Ability to read and understand complex engineering drawings.\n   \n  \n Ireland Pay Ranges: Ireland : €18.74 - €31.56 EUR Hourly\n Ireland : €38,000 - €64,000 EUR Annual\n \n   \n  \n At Stryker, we believe transparency helps candidates make confident decisions about their next career step. Compensation is an important part of that process and we want to be clear about how pay is determined. The compensation information posted for this role may be presented as a salary range or a fixed amount depending on the role.  In addition to base salary, this role may be eligible for incentive compensation (such as bonus and/or commissions where applicable), along with Stryker’s comprehensive benefits package.\n  \n If you’d like to learn more about the salary or the benefits associated with this role, your recruiter will be happy to walk you through the details as you progress through the hiring process.\n   \n  \nTravel Percentage: None",
+  "posted_at": "2026-12-04T00:00:00+00:00",
+  "source": "workday",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": 64000,
+  "permit_route": "critical_skills",
+  "score": 36,
+  "band": "stretch",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 0,
+    "note": "This job title is not one your CV qualifies you for — capped accordingly"
+   },
+   {
+    "label": "Early careers",
+    "points": 20,
+    "note": "Flagged as intern"
+   },
+   {
+    "label": "Tools you have",
+    "points": 0,
+    "note": "Names none of the tools you actually use"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 7,
+    "note": "Ireland"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 6,
+    "note": "Issued 3 employment permit(s) this year"
+   },
+   {
+    "label": "Shift work",
+    "points": 3,
+    "note": "Shift pattern - you already did a year of permanent nights"
+   }
+  ],
+  "sponsor_tier": 3,
+  "permits": 3,
+  "company_site": "https://careers.stryker.com/",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "field",
+    "detail": "engineering role",
+    "quote": "Test Lab Technician"
    }
   ],
   "eligibility_flags": [],
@@ -43415,7 +43566,7 @@
   "company_site": "https://www.centralbank.ie/careers",
   "first_seen": "2026-11-12T08:22:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -44004,7 +44155,7 @@
   "company_site": "https://www.zurich.ie/careers/career-opportunities/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44072,7 +44223,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44145,7 +44296,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44213,7 +44364,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44281,7 +44432,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44349,7 +44500,7 @@
   "company_site": "https://www.crawco.com/careers",
   "first_seen": "2026-09-02T03:59:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44417,7 +44568,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-03T18:27:48+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44568,7 +44719,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-14T12:29:32+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -44722,7 +44873,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-22T22:36:06+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -45497,7 +45648,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-01T15:22:53+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -45718,7 +45869,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-09T20:51:33+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -46200,6 +46351,90 @@
    "family": "Accounts / finance assistant",
    "years": null
   }
+ },
+ {
+  "id": "b631a072daefaeb1",
+  "title": "Manufacturing Engineer",
+  "company": "Stryker Ireland",
+  "location": "Cork, Ireland",
+  "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Cork-Ireland/Manufacturing-Engineer_R578142",
+  "description": "Work Flexibility: Onsite \n \n \n\n Engineer – Additive Manufacturing . Initial 23 month FTC \n This role is a great opportunity to work in a state of the art site, working on ground breaking technology. This team are tasked with manufacturing in business growth and have a focus on bringing new technology into the site along with great supporting cost saving initiative projects. Junior engineering position.\n\n Talents we are looking for: \n\n Analytical problem solvers. People who go beyond just fixing to identify root causes, evaluate optimal solutions, and recommend comprehensive upgrades to prevent future issues. \n Dedicated achievers. People who thrive in a fast-paced environment and will stop at nothing to ensure a project is complete and meets regulations and expectations. \n Curious learners. People who seek out cutting-edge research and information to expand and enhance their ability to develop new ideas into reality. \n Goal-oriented developers. Keeping the customer and requirements squarely in focus, people who deliver safe and robust solutions. \n User-focused creators. People who imagine with the user in mind, developing technology that helps change patients’ lives. \n \n What you will do: \n Ensure quality of process and product as defined in appropriate OS and Material specifications. \n Participate in FMEA, Control Plan, SOP and PPAP generation associated with product transfers and scale ups. \n Support capital acquisition activity from specifying equipment, contract negotiation, Installation and validation. \n Interface with Materials Science, Design and Quality Assurance departments to provide customer with a quality product in a timely manner. \n Validation, Appraisal and support of coating suppliers, machining suppliers and raw material suppliers e.g. Forgings, titanium etc. \n Lead and participate cross functional and cross divisional process improvement initiatives. \n Provide engineering support for new Product and new process introduction, ensuring that all activities are completed and documented in accordance with Stryker New product Development Process. \n Process validation for products and processes; VP, IQ, OQ, PQ and associated documentation. \n Conduct Gauge R&R studies for products and new processes. \n \n What you will need: \n Level 8 Degree in Engineering or Science. \n 0- 2 years’ experience in a manufacturing and or FDA regulated environment. \n Strong communication skills with both internal and external stakeholders. \n Self-starter with demonstrated efficient work methods, analytical & problem  solving skills and ability to handle multiple tasks in a fast-paced environment \n \n   \n  \n Ireland Pay Ranges: Ireland : €40,000 - €67,000 EUR Annual\n \n   \n  \n At Stryker, we believe transparency helps candidates make confident decisions about their next career step. Compensation is an important part of that process and we want to be clear about how pay is determined. The compensation information posted for this role may be presented as a salary range or a fixed amount depending on the role.  In addition to base salary, this role may be eligible for incentive compensation (such as bonus and/or commissions where applicable), along with Stryker’s comprehensive benefits package.\n  \n If you’d like to learn more about the salary or the benefits associated with this role, your recruiter will be happy to walk you through the details as you progress through the hiring process.\n   \n  \nTravel Percentage: 10%",
+  "posted_at": "2026-12-01T00:00:00+00:00",
+  "source": "workday",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": 67000,
+  "permit_route": "critical_skills",
+  "score": 34,
+  "band": "stretch",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 0,
+    "note": "This job title is not one your CV qualifies you for — capped accordingly"
+   },
+   {
+    "label": "Early careers",
+    "points": 20,
+    "note": "Flagged as junior"
+   },
+   {
+    "label": "Tools you have",
+    "points": 0,
+    "note": "Names none of the tools you actually use"
+   },
+   {
+    "label": "How you already work",
+    "points": 1,
+    "note": "Mentions process improvement — the way you worked at TCS"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 7,
+    "note": "Ireland"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 6,
+    "note": "Issued 3 employment permit(s) this year"
+   }
+  ],
+  "sponsor_tier": 3,
+  "permits": 3,
+  "company_site": "https://careers.stryker.com/",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "field",
+    "detail": "engineering role",
+    "quote": "Manufacturing Engineer"
+   },
+   {
+    "code": "degree",
+    "detail": "degree in a discipline she does not hold",
+    "quote": "Level 8 Degree in Engineering or Science"
+   }
+  ],
+  "eligibility_flags": [
+   {
+    "code": "contract",
+    "detail": "fixed-term or temporary contract",
+    "quote": "Initial 23 month FTC"
+   }
+  ],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
  },
  {
   "id": "f5afc00018205bdc",
@@ -47350,7 +47585,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -47883,7 +48118,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -48192,7 +48427,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -50842,7 +51077,7 @@
   "company_site": "https://www.cscglobal.com/service/careers/",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -51007,7 +51242,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -51080,7 +51315,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -51226,7 +51461,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -51299,7 +51534,7 @@
   "company_site": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick",
   "first_seen": "2026-09-02T03:53:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -53974,7 +54209,7 @@
   "company_site": "https://www.apexgroup.com/careers/",
   "first_seen": "2026-11-04T10:13:56+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -54052,7 +54287,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-05T19:16:17+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -54200,7 +54435,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-11-09T20:51:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -55086,7 +55321,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-09-01T22:22:46+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2135",
    "matched_title": "Systems Analyst",
@@ -55169,7 +55404,7 @@
   "company_site": "",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -55247,7 +55482,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -55320,7 +55555,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -55393,7 +55628,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -55461,7 +55696,7 @@
   "company_site": "https://kpmg.com/ie/en/careers/graduate.html",
   "first_seen": "2026-09-02T03:59:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -57405,7 +57640,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -58423,7 +58658,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-10-03T11:58:35+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -58821,7 +59056,7 @@
   "company_site": "https://careers.bankofamerica.com/en-us/job-search/ireland",
   "first_seen": "2026-10-07T17:43:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -59520,7 +59755,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -59598,7 +59833,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -60232,7 +60467,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-05T19:16:17+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -60489,7 +60724,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "972ad2421ec0e048",
@@ -60815,7 +61052,7 @@
   "company_site": "",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -60909,7 +61146,7 @@
   "company_site": "https://www.fenergo.com/careers",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -61117,7 +61354,7 @@
   "company_site": "",
   "first_seen": "2026-11-20T10:46:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -61534,7 +61771,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -61792,7 +62029,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": true,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "e79cbaaa5bfaf1e9",
@@ -61847,7 +62086,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -61915,7 +62154,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -61983,7 +62222,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -62051,7 +62290,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -62134,76 +62373,6 @@
   "crack_it": null,
   "closed": true,
   "closed_at": "2026-11-03T16:16:49+00:00",
-  "bpo": false
- },
- {
-  "id": "a6a8e43b2a19afdc",
-  "title": "Trainee Buyer",
-  "company": "Primark / Penneys",
-  "location": "Dublin 1, ie",
-  "url": "https://jobs.smartrecruiters.com/Primark / Penneys/744000150135154",
-  "description": "",
-  "posted_at": "2026-09-17T14:46:14.453Z",
-  "source": "smartrecruiters",
-  "department": "",
-  "employment_type": "Full-time",
-  "sponsorship": null,
-  "salary_eur": null,
-  "permit_route": null,
-  "score": 28,
-  "band": "weak",
-  "breakdown": [
-   {
-    "label": "Role fit",
-    "points": 0,
-    "note": "This job title is not one your CV qualifies you for — capped accordingly"
-   },
-   {
-    "label": "Early careers",
-    "points": 12,
-    "note": "Flagged as trainee"
-   },
-   {
-    "label": "Tools you have",
-    "points": 0,
-    "note": "Names none of the tools you actually use"
-   },
-   {
-    "label": "Industry fit",
-    "points": 0,
-    "note": "Not in insurance, finance or operations"
-   },
-   {
-    "label": "Location",
-    "points": 10,
-    "note": "Dublin"
-   },
-   {
-    "label": "Sponsorship",
-    "points": 6,
-    "note": "Issued 1 employment permit(s) this year"
-   }
-  ],
-  "sponsor_tier": 3,
-  "permits": 1,
-  "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
-  "first_seen": "2026-09-17T15:04:34+00:00",
-  "is_new": false,
-  "last_seen": "2026-10-21T01:55:58+00:00",
-  "csol": null,
-  "eligibility": "blocked",
-  "eligibility_reasons": [
-   {
-    "code": "field",
-    "detail": "sales or retail role",
-    "quote": "Trainee Buyer"
-   }
-  ],
-  "eligibility_flags": [],
-  "eligibility_bonuses": [],
-  "crack_it": null,
-  "closed": true,
-  "closed_at": "2026-10-21T06:52:55+00:00",
   "bpo": false
  },
  {
@@ -62803,7 +62972,7 @@
   "company_site": "https://maples.com/en/careers",
   "first_seen": "2026-10-03T15:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -62881,7 +63050,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -63102,7 +63271,7 @@
   "company_site": "",
   "first_seen": "2026-10-06T15:45:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -64490,7 +64659,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T16:11:32+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -65105,7 +65274,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-10-30T14:48:29+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -66615,7 +66784,7 @@
   "company_site": "https://jobs.aib.ie/go/Search-All-Jobs/3834700/",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -66711,7 +66880,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -68274,7 +68443,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -68342,7 +68511,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -68410,7 +68579,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -68478,7 +68647,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -68546,7 +68715,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -69414,7 +69583,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -69482,7 +69651,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -69711,7 +69880,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-24T18:24:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70010,7 +70179,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "accountant",
@@ -70333,7 +70502,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70479,7 +70648,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70628,7 +70797,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70696,7 +70865,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70769,7 +70938,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70837,7 +71006,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -70905,7 +71074,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71041,7 +71210,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71189,7 +71358,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71257,7 +71426,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71325,7 +71494,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71393,7 +71562,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71461,7 +71630,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71529,7 +71698,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -71872,7 +72041,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-09-03T11:16:40+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -72108,7 +72277,7 @@
   "company_site": "",
   "first_seen": "2026-09-11T01:24:55+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -72800,7 +72969,7 @@
   "company_site": "https://workday.wd5.myworkdayjobs.com/Workday",
   "first_seen": "2026-10-14T17:18:24+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -73262,7 +73431,7 @@
   "company_site": "https://jobs.concentrix.com/job-search/?country=Ireland",
   "first_seen": "2026-10-27T18:31:09+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -73335,7 +73504,7 @@
   "company_site": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
   "first_seen": "2026-10-28T18:26:53+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -74156,7 +74325,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-12T01:13:38+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -74847,7 +75016,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-16T17:06:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -75898,7 +76067,7 @@
   "company_site": "https://careers.datadoghq.com",
   "first_seen": "2026-10-03T01:15:04+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -76057,7 +76226,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-10-03T11:58:35+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -77824,7 +77993,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -78583,7 +78752,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -79917,7 +80086,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-10-03T11:58:35+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -80155,7 +80324,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -80666,7 +80835,7 @@
   "company_site": "https://www.cscglobal.com/service/careers/",
   "first_seen": "2026-10-14T17:18:24+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -81288,7 +81457,7 @@
   "company_site": "https://careers.marsh.com/global/en/mercer-search",
   "first_seen": "2026-10-22T19:11:56+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -82612,7 +82781,7 @@
   "company_site": "https://careers.marsh.com/global/en/mercer-search",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -82700,7 +82869,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -83391,7 +83560,7 @@
   "company_site": "https://careers.jpmorgan.com/global/en/students",
   "first_seen": "2026-11-25T12:00:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -83690,7 +83859,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -83930,7 +84099,7 @@
   "company_site": "https://www.apexgroup.com/careers/",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -84099,7 +84268,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "141bf1a86a943bfe",
@@ -84234,7 +84405,7 @@
   "company_site": "https://careers.fbdgroup.com/search/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -84312,7 +84483,7 @@
   "company_site": "https://www.waystone.com/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -84624,7 +84795,7 @@
   "company_site": "https://careers.fbdgroup.com/search/",
   "first_seen": "2026-09-04T15:03:12+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -86117,7 +86288,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -87481,7 +87652,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-11-10T18:49:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -87634,7 +87805,7 @@
   "company_site": "",
   "first_seen": "2026-11-12T05:37:29+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -87782,7 +87953,7 @@
   "company_site": "https://careers.fbdgroup.com/search/",
   "first_seen": "2026-11-13T11:08:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -87860,7 +88031,7 @@
   "company_site": "https://careers.fbdgroup.com/search/",
   "first_seen": "2026-11-13T11:08:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89229,7 +89400,7 @@
   "company_site": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89307,7 +89478,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-17T18:06:14+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89375,7 +89546,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-18T23:21:05+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89682,7 +89853,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89822,7 +89993,7 @@
   "company_site": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -89895,7 +90066,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -90276,7 +90447,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -90489,7 +90660,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-14T23:41:58+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -90732,7 +90903,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -90891,7 +91062,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-28T14:45:12+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -91668,7 +91839,7 @@
   "company_site": "https://www.centralbank.ie/careers",
   "first_seen": "2026-11-12T08:22:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -91832,7 +92003,9 @@
   ],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "f637f27d5c4e7cf0",
@@ -92211,7 +92384,7 @@
   "company_site": "",
   "first_seen": "2026-11-14T21:33:01+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -92554,7 +92727,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "995cb334ecced2c9",
@@ -92614,7 +92789,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-20T18:58:59+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -92695,7 +92870,7 @@
   "company_site": "",
   "first_seen": "2026-11-20T18:58:59+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -93000,7 +93175,7 @@
   "company_site": "https://jobs.aib.ie/go/Search-All-Jobs/3834700/",
   "first_seen": "2026-11-26T22:26:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -93237,7 +93412,7 @@
   "company_site": "https://jobs.citi.com/location/dublin-jobs/287/2963597-7521314-7778677-2964574/4",
   "first_seen": "2026-09-01T22:22:46+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -94561,7 +94736,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -95891,7 +96066,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-09T20:51:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -96202,7 +96377,7 @@
   "company_site": "",
   "first_seen": "2026-11-12T05:37:29+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -96656,7 +96831,7 @@
   "company_site": "https://jobs.ajg.com/ajg-uk/jobs?location=Ireland",
   "first_seen": "2026-11-19T13:43:23+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -96735,7 +96910,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -97177,7 +97352,7 @@
   "company_site": "",
   "first_seen": "2026-11-27T22:47:23+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -97399,7 +97574,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -97472,7 +97647,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -97683,7 +97858,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -98616,7 +98791,7 @@
   "company_site": "https://careers.statestreet.com/global/en/search-results",
   "first_seen": "2026-10-15T16:08:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2135",
    "matched_title": "Systems Analyst",
@@ -99416,7 +99591,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99489,7 +99664,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99562,7 +99737,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99635,7 +99810,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99708,7 +99883,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99786,7 +99961,7 @@
   "company_site": "",
   "first_seen": "2026-10-20T10:05:01+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -99934,7 +100109,7 @@
   "company_site": "",
   "first_seen": "2026-10-21T06:52:55+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -100007,7 +100182,7 @@
   "company_site": "",
   "first_seen": "2026-10-21T06:52:55+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -100075,7 +100250,7 @@
   "company_site": "",
   "first_seen": "2026-10-22T19:11:56+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -100778,7 +100953,7 @@
   "company_site": "https://careers.statestreet.com/global/en/search-results",
   "first_seen": "2026-11-09T20:51:33+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2135",
    "matched_title": "Systems Analyst",
@@ -101084,7 +101259,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -101157,7 +101332,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -101231,7 +101406,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -101618,7 +101793,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-16T17:06:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -101920,7 +102095,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-23T11:25:27+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -102310,7 +102485,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -102455,7 +102630,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -102753,7 +102928,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -102826,7 +103001,7 @@
   "company_site": "https://careers.fbdgroup.com/search/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -106008,7 +106183,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-11-05T11:49:51+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -107000,7 +107175,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -107837,7 +108012,7 @@
   "company_site": "",
   "first_seen": "2026-11-20T18:58:59+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -108479,6 +108654,79 @@
   "crack_it": null
  },
  {
+  "id": "97032154bfb5cb94",
+  "title": "Bus Éireann",
+  "company": "CIÉ Group (Irish Rail, Dublin Bus, Bus Éireann)",
+  "location": "Dublin",
+  "url": "https://careers.buseireann.ie/job/administrator-vetting-department-dublin-6104057",
+  "description": "Back to job search\nDiscipline:\nCorporate & Support\nJob type:\nReplacement\nSalary:\n31,920\nContact email:\nrecruitment@buseireann.ie\nJob ref:\n011321\nExpiry date:\n13 Dec 2026 23:59\nAs a member of Bus Éireann’s Vetting and Child Safeguarding Office, this administrative role requires a highly trustworthy individual capable of managing sensitive and confidential information within a secure environment. The successful candidate will be responsible for processing and validating vetting applicant documentation and liaising with both internal and external parties to ensure strict adherence to company policies and regulatory requirements.\nThe role requires an independent, diligent professional who demonstrates a high degree of accuracy, integrity and attention to detail. Excellent communication, organisational and administrative skills are essential, along with the ability to perform effectively under pressure.\nProficiency in Microsoft Office applications including Outlook, Word and Excel is mandatory, alongside experience managing various record-keeping systems.\nIt is a condition of the role that the successful candidate must be sanctioned and approved for access to the National Vetting Bureau System by An Garda Síochána National Vetting Bureau.\nFor the role profile, please click here.\nFor the Clerical Behavioural Competencies, please click here.\nApply Now Save this job\nAdministrator, Vetting Department, Dublin.\nJob location:\nJob salary: 31,920\nAs a member of Bus Éireann’s Vetting and Child ...\nSenior Coordinator, Employee Services, Cork\nJob location: Cork\nJob salary: 57236 to 999999\nThe Senior Coordinator plays a pivotal role in ...\nService Delivery Manager, Waterford Operations\nJob location: Waterford\nBus Éireann is Ireland’s national bus company, ...\nBy submitting your details you agree to our\nT&Cs",
+  "posted_at": "",
+  "source": "joblinks",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": null,
+  "permit_route": null,
+  "score": 19,
+  "band": "weak",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 0,
+    "note": "This job title is not one your CV qualifies you for — capped accordingly"
+   },
+   {
+    "label": "Early careers",
+    "points": 0,
+    "note": "No graduate/junior/internship signal"
+   },
+   {
+    "label": "Tools you have",
+    "points": 7,
+    "note": "Wants excel — all on your CV"
+   },
+   {
+    "label": "How you already work",
+    "points": 1,
+    "note": "Mentions attention to detail — the way you worked at TCS"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 10,
+    "note": "Dublin"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 1,
+    "note": "Sponsorship not established either way"
+   }
+  ],
+  "sponsor_tier": 1,
+  "permits": 0,
+  "company_site": "https://www.cie.ie/Careers",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "field",
+    "detail": "not her line of work",
+    "quote": "Bus Éireann"
+   }
+  ],
+  "eligibility_flags": [],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
+ },
+ {
   "id": "1eaa31166c6a7de7",
   "title": "Deal Desk Analyst - Dublin",
   "company": "Datadog",
@@ -108915,7 +109163,7 @@
   "company_site": "https://workday.wd5.myworkdayjobs.com/Workday",
   "first_seen": "2026-09-02T03:53:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -109575,7 +109823,7 @@
   "company_site": "https://bdoireland.pinpointhq.com/",
   "first_seen": "2026-09-22T12:17:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -110974,7 +111222,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-10-16T18:13:53+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -111815,7 +112063,7 @@
   "company_site": "https://www.ergogroup.ie/careers/",
   "first_seen": "2026-10-21T12:06:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -112689,7 +112937,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-10-25T22:10:52+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -112763,7 +113011,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-10-26T00:20:39+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -113187,7 +113435,7 @@
   "company_site": "",
   "first_seen": "2026-10-29T10:01:04+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -114709,7 +114957,7 @@
   "company_site": "",
   "first_seen": "2026-11-03T16:16:49+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -115658,7 +115906,7 @@
   "company_site": "https://www.hse.ie/eng/careers/",
   "first_seen": "2026-11-09T10:10:18+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -120578,7 +120826,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -120941,7 +121189,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -121530,7 +121778,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -122264,7 +122512,7 @@
   "company_site": "",
   "first_seen": "2026-09-11T01:24:55+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -123119,7 +123367,7 @@
   "company_site": "https://jobs.fidelity.com/",
   "first_seen": "2026-10-15T19:13:32+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -125476,7 +125724,7 @@
   "company_site": "https://www.fmc.com/en/careers",
   "first_seen": "2026-10-29T17:36:48+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -128078,7 +128326,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-11-19T21:57:02+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -128161,7 +128409,7 @@
   "company_site": "https://www.genesys.com/company/careers",
   "first_seen": "2026-11-20T10:46:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -128849,7 +129097,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-27T14:16:52+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -129658,7 +129906,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -129876,7 +130124,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -129944,7 +130192,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-09-01T19:24:15+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -131729,7 +131977,7 @@
   "company_site": "https://www.addleshawgoddard.com/en/careers/",
   "first_seen": "2026-10-01T16:30:27+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -132038,7 +132286,7 @@
   "company_site": "https://careers.bankofamerica.com/en-us/job-search/ireland",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -132116,7 +132364,7 @@
   "company_site": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -132189,7 +132437,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -132419,7 +132667,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -133624,7 +133872,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-15T17:00:12+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -134724,7 +134972,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-10-21T01:55:58+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -135387,7 +135635,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-10-23T10:45:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -137619,7 +137867,7 @@
   "company_site": "https://www.fenergo.com/careers",
   "first_seen": "2026-11-05T11:49:51+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -137702,7 +137950,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "758abf6991182ee3",
@@ -140837,7 +141087,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-13T18:46:39+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -141950,7 +142200,7 @@
   "company_site": "https://www.fenergo.com/careers",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142165,7 +142415,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142233,7 +142483,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142460,7 +142710,7 @@
   "company_site": "",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142538,7 +142788,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-18T23:21:05+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142606,7 +142856,7 @@
   "company_site": "https://careers.datadoghq.com",
   "first_seen": "2026-11-18T23:21:05+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142758,7 +143008,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-19T21:57:02+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -142975,7 +143225,7 @@
   "company_site": "https://careers.stryker.com/",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -143130,7 +143380,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-25T20:53:10+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "flagged",
   "eligibility_reasons": [],
@@ -143216,7 +143466,7 @@
   "company_site": "https://www.genesys.com/company/careers",
   "first_seen": "2026-11-25T20:53:10+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -143640,7 +143890,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-26T13:10:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -143778,7 +144028,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-27T14:16:52+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -143921,7 +144171,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-11-27T22:47:23+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144240,7 +144490,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144319,7 +144569,7 @@
   "company_site": "https://life-careers.com/search-jobs",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144392,7 +144642,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144470,7 +144720,7 @@
   "company_site": "https://careers.ryanair.com",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144616,7 +144866,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144754,7 +145004,7 @@
   "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
   "first_seen": "2026-12-04T23:41:06+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -144762,6 +145012,74 @@
     "code": "field",
     "detail": "IT support or infrastructure role",
     "quote": "SOC Analyst"
+   }
+  ],
+  "eligibility_flags": [],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
+ },
+ {
+  "id": "ff7206e0133723ed",
+  "title": "Legal Pa Construction",
+  "company": "Addleshaw Goddard Ireland",
+  "location": "Dublin 12 Month Ftc Dublin County Dublin Ireland",
+  "url": "https://joinus.addleshawgoddard.com/jobs/legal-pa-construction-dublin-12-month-ftc-dublin-county-dublin-ireland",
+  "description": "",
+  "posted_at": "",
+  "source": "sitemap",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": null,
+  "permit_route": null,
+  "score": 16,
+  "band": "weak",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 0,
+    "note": "This job title is not one your CV qualifies you for — capped accordingly"
+   },
+   {
+    "label": "Early careers",
+    "points": 0,
+    "note": "No graduate/junior/internship signal"
+   },
+   {
+    "label": "Tools you have",
+    "points": 0,
+    "note": "Names none of the tools you actually use"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 10,
+    "note": "Dublin"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 6,
+    "note": "Issued 1 employment permit(s) this year"
+   }
+  ],
+  "sponsor_tier": 3,
+  "permits": 1,
+  "company_site": "https://www.addleshawgoddard.com/en/careers/",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "field",
+    "detail": "engineering role",
+    "quote": "Legal Pa Construction"
    }
   ],
   "eligibility_flags": [],
@@ -144975,7 +145293,7 @@
   "company_site": "https://jobs.apple.com/en-ie/search?location=ireland-IRLC",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -145777,7 +146095,7 @@
   "company_site": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
   "first_seen": "2026-10-03T11:58:35+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -146166,7 +146484,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-03T20:23:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -146319,7 +146637,7 @@
   "company_site": "https://careers.northerntrust.com/jobs",
   "first_seen": "2026-10-05T15:11:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -148262,7 +148580,7 @@
   "company_site": "https://careers.stryker.com/",
   "first_seen": "2026-11-02T23:58:36+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -148340,7 +148658,7 @@
   "company_site": "",
   "first_seen": "2026-11-03T16:16:49+00:00",
   "is_new": false,
-  "last_seen": "2026-11-27T22:47:23+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -148818,7 +149136,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-11T18:56:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -148977,7 +149295,7 @@
   "company_site": "https://www.centralbank.ie/careers",
   "first_seen": "2026-11-12T08:22:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -149060,7 +149378,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -149371,7 +149689,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -149800,7 +150118,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-20T10:46:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150030,7 +150348,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-23T02:43:44+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150189,7 +150507,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-24T18:24:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150335,7 +150653,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-28T13:32:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150408,7 +150726,7 @@
   "company_site": "https://bdoireland.pinpointhq.com/",
   "first_seen": "2026-11-30T23:06:48+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -150582,7 +150900,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150662,7 +150980,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150737,7 +151055,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -150820,7 +151138,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151102,7 +151420,7 @@
   "company_site": "https://www.tp.com/en-ie/locations/ireland/careers/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151170,7 +151488,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151238,7 +151556,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151306,7 +151624,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151374,7 +151692,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151442,7 +151760,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -151580,7 +151898,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-09-02T01:29:46+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -152160,7 +152478,7 @@
   "company_site": "https://www.aioinissaydowa.eu/careers/",
   "first_seen": "2026-09-11T13:01:40+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -152663,7 +152981,7 @@
   "company_site": "https://www.aioinissaydowa.eu/careers/",
   "first_seen": "2026-09-24T22:25:19+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -154113,7 +154431,7 @@
   "company_site": "https://www.ey.com/en_ie/careers/students",
   "first_seen": "2026-10-19T23:08:30+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -154404,7 +154722,7 @@
   "company_site": "https://careers.stryker.com/",
   "first_seen": "2026-10-22T19:11:56+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157058,7 +157376,7 @@
   "company_site": "https://www.aioinissaydowa.eu/careers/",
   "first_seen": "2026-11-10T03:16:03+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157288,7 +157606,7 @@
   "company_site": "https://www.ergogroup.ie/careers/",
   "first_seen": "2026-11-11T18:56:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157436,7 +157754,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-12T01:13:38+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157504,7 +157822,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-12T01:13:38+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157572,7 +157890,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-12T01:13:38+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -157947,7 +158265,7 @@
   "company_site": "https://www.ergogroup.ie/careers/",
   "first_seen": "2026-11-12T22:58:32+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -158110,7 +158428,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -158936,7 +159254,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
@@ -158954,7 +159272,7 @@
   "company": "Vistra Ireland",
   "location": "",
   "url": "https://careers.vistra.com/job/Accountant-%28Warszawa%2C-Lublin%2C-Wroc%C5%82aw-lub-Pozna%C5%84%29/1455164533/",
-  "description": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\nModify Cookie Preferences\nReject All Cookies\nAccept All Cookies\nSkip to main content\nApplication Login\nOur opportunities!\nSearch & Apply\nJob Description\nJob Title:\nAccountant (Warszawa, Lublin, Wrocław lub Poznań)\nPosting Start Date:\n11/6/26\nJob Description:\nDołączenie do firmy Vistra jeszcze nigdy nie było tak ekscytujące!\nW Vistra naszym celem jest postęp. Wierzymy, że nasi klienci mają moc zmieniania świata i robienia wielkich rzeczy dla globalnego postępu. Istniejemy po to, aby usuwać przeszkody wynikające z zawiłości globalnego biznesu, a także, by pomagać naszym klientom osiągać postęp.\nPostęp może wydarzyć się tylko wtedy, gdy ludzie zjednoczą się i podejmą działania. Jesteśmy absolutnie zaangażowani w budowanie kultury, w której nasi pracownicy mogą to robić.\nMamy dla Ciebie świetną propozycję, aby dołączyć do naszego zespołu jako Accountant, na stałe, w wymiarze pełnego etatu.  Stanowisko dostępne jest w jednej z naszych lokalizacji w Polsce: Warszawa, Lublin, Wrocław lub Poznań , w modelu hybrydowym  i daje możliwość przyczynienia się do rozwoju naszego działu Księgowości.\nZakres obowiązków:\nKompleksowe prowadzenie ksiąg powierzonych Klientów\nDekretowanie i księgowanie dokumentów księgowych\nRozliczanie podatków (VAT, CIT) oraz sporządzanie deklaracji i informacji do odpowiednich Urzędów\nPrzygotowywanie sprawozdań finansowych, raportów, miesięcznych bilansów, rachunków wyników\nPrzygotowywanie i dokonywanie płatności\nObsługa audytów księgowych i podatkowych\nKomunikacja z Klientami\nProfil :\nCo najmniej 2-letnie doświadczenie zawodowe na podobnym stanowisku\nDobra znajomość języka angielskiego\nWykształcenie kierunkowe\nPraktyczna znajomość zagadnień z zakresu przepisów podatkowych oraz ustawy o rachunkowości (CIT/VAT/MSSF)\nUmiejętność budowania relacji z klientem zewnętrznym i wewnętrznym\nDoskonała umiejętność organizacji pracy\nCo oferujemy:\nZdrowie pracowników jest dla nas ważne – otrzymasz możliwość dofinansowania do prywatnej opieki medycznej dla Ciebie i Twoich bliskich.\nDbamy o zdrowy tryb życia i aktywność sportową – otrzymasz możliwość dofinansowania do karty Multisport.\nJeżeli tak jak my cenisz sobie work-life balance, to zapewne ucieszy Cię, że umożliwiamy elastyczne godziny pracy i tryb pracy hybrydowej.\nWażne jest dla Ciebie bezpieczeństwo? Otrzymasz możliwość wykupienia dodatkowego ubezpieczenia na życie.\nPonieważ chcemy wspierać Twój rozwój, umożliwimy Ci dołączenie na bezpłatne lekcje z języka angielskiego lub niemieckiego.\nGwarantujemy stabilność zatrudnienia: umowa o pracę z firmą działającą globalnie, o ugruntowanej pozycji na rynku.\nPonieważ najważniejszy jest dla nas Twój rozwój zawodowy, zapewnimy szkolenia wewnętrzne, a także dofinansowanie do szkoleń zewnętrznych lub studiów podyplomowych, a także jasną ścieżka kariery Vistra.\nMając na uwadze Twoją wygodę oraz oszczędność czasu, nasze nowoczesne biuro jest zlokalizowane w centrum miasta.\nJesteśmy świadomi ekologicznie: adoptujemy pszczoły, zachęcamy pracowników do przyjeżdżania rowerem (mamy rowerowy parking!), a nasz budynek jest eco-friendly.\nLegal notice\nSecurity\nPrivacy Policy\nGDPR compliance\nModern slavery statement\nRegulatory\nOpens in a new tab.\nCookie Consent Manager\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\nRequired Cookies\nThese cookies are required to use this website and can't be turned off.\nShow More Details\nProvider\nDescription\nEnabled\nSAP as service provider\nWe use the following session cookies, which are all required to enable the website to function:\n\"route\" is used for session stickiness\n\"careerSiteCompanyId\" is used to send the request to the correct data center\n\"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n\"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\nCookies from provider SAPasserviceprovider are required and cannot be turned off\nFunctional Cookies\nThese cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these third-parties make available may be impacted if you do not accept these cookies.\nConsent to all Functional Cookies\nYouTube\nYouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies will disable your ability to watch or interact with YouTube videos.\nCookie Policy\nTerms and Conditions\nConsent to cookies from provider YouTube\nVimeo\nVimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or interact with Vimeo videos.\nConsent to cookies from provider Vimeo\nAdvertising Cookies\nThese cookies serve ads that are relevant to your interests. You may freely choose to accept or decline these cookies at any time. Note that certain functionality that these third parties make available may be impacted if you do not accept these cookies.\nConsent to all Advertising Cookies\nAddThis\nGoogle Analytics is a web analytics service offered by Google that tracks and reports website traffic.\nCookie Information\nConsent to cookies from provider AddThis\nLinkedIn\nLinkedIn is an employment-oriented social networking service. We use the Apply with LinkedIn feature to allow you to apply for jobs using your LinkedIn profile. Opting out of LinkedIn cookies will disable your ability to use Apply with LinkedIn.\nCookie Table\nConsent to cookies from provider LinkedIn\nConfirm My Choices",
+  "description": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\nModify Cookie Preferences\nReject All Cookies\nAccept All Cookies\nSkip to main content\nApplication Login\nOur opportunities!\nSearch & Apply\nJob Description\nJob Title:\nAccountant (Warszawa, Lublin, Wrocław lub Poznań)\nPosting Start Date:\n12/1/26\nJob Description:\nDołączenie do firmy Vistra jeszcze nigdy nie było tak ekscytujące!\nW Vistra naszym celem jest postęp. Wierzymy, że nasi klienci mają moc zmieniania świata i robienia wielkich rzeczy dla globalnego postępu. Istniejemy po to, aby usuwać przeszkody wynikające z zawiłości globalnego biznesu, a także, by pomagać naszym klientom osiągać postęp.\nPostęp może wydarzyć się tylko wtedy, gdy ludzie zjednoczą się i podejmą działania. Jesteśmy absolutnie zaangażowani w budowanie kultury, w której nasi pracownicy mogą to robić.\nMamy dla Ciebie świetną propozycję, aby dołączyć do naszego zespołu jako Accountant, na stałe, w wymiarze pełnego etatu.  Stanowisko dostępne jest w jednej z naszych lokalizacji w Polsce: Warszawa, Lublin, Wrocław lub Poznań , w modelu hybrydowym  i daje możliwość przyczynienia się do rozwoju naszego działu Księgowości.\nZakres obowiązków:\nKompleksowe prowadzenie ksiąg powierzonych Klientów\nDekretowanie i księgowanie dokumentów księgowych\nRozliczanie podatków (VAT, CIT) oraz sporządzanie deklaracji i informacji do odpowiednich Urzędów\nPrzygotowywanie sprawozdań finansowych, raportów, miesięcznych bilansów, rachunków wyników\nPrzygotowywanie i dokonywanie płatności\nObsługa audytów księgowych i podatkowych\nKomunikacja z Klientami\nProfil :\nCo najmniej 2-letnie doświadczenie zawodowe na podobnym stanowisku\nDobra znajomość języka angielskiego\nWykształcenie kierunkowe\nPraktyczna znajomość zagadnień z zakresu przepisów podatkowych oraz ustawy o rachunkowości (CIT/VAT/MSSF)\nUmiejętność budowania relacji z klientem zewnętrznym i wewnętrznym\nDoskonała umiejętność organizacji pracy\nCo oferujemy:\nZdrowie pracowników jest dla nas ważne – otrzymasz możliwość dofinansowania do prywatnej opieki medycznej dla Ciebie i Twoich bliskich.\nDbamy o zdrowy tryb życia i aktywność sportową – otrzymasz możliwość dofinansowania do karty Multisport.\nJeżeli tak jak my cenisz sobie work-life balance, to zapewne ucieszy Cię, że umożliwiamy elastyczne godziny pracy i tryb pracy hybrydowej.\nWażne jest dla Ciebie bezpieczeństwo? Otrzymasz możliwość wykupienia dodatkowego ubezpieczenia na życie.\nPonieważ chcemy wspierać Twój rozwój, umożliwimy Ci dołączenie na bezpłatne lekcje z języka angielskiego lub niemieckiego.\nGwarantujemy stabilność zatrudnienia: umowa o pracę z firmą działającą globalnie, o ugruntowanej pozycji na rynku.\nPonieważ najważniejszy jest dla nas Twój rozwój zawodowy, zapewnimy szkolenia wewnętrzne, a także dofinansowanie do szkoleń zewnętrznych lub studiów podyplomowych, a także jasną ścieżka kariery Vistra.\nMając na uwadze Twoją wygodę oraz oszczędność czasu, nasze nowoczesne biuro jest zlokalizowane w centrum miasta.\nJesteśmy świadomi ekologicznie: adoptujemy pszczoły, zachęcamy pracowników do przyjeżdżania rowerem (mamy rowerowy parking!), a nasz budynek jest eco-friendly.\nLegal notice\nSecurity\nPrivacy Policy\nGDPR compliance\nModern slavery statement\nRegulatory\nOpens in a new tab.\nCookie Consent Manager\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\nRequired Cookies\nThese cookies are required to use this website and can't be turned off.\nShow More Details\nProvider\nDescription\nEnabled\nSAP as service provider\nWe use the following session cookies, which are all required to enable the website to function:\n\"route\" is used for session stickiness\n\"careerSiteCompanyId\" is used to send the request to the correct data center\n\"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n\"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\nCookies from provider SAPasserviceprovider are required and cannot be turned off\nFunctional Cookies\nThese cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these third-parties make available may be impacted if you do not accept these cookies.\nConsent to all Functional Cookies\nYouTube\nYouTube is a video-sharing service where users can create their own profile, upload videos, watch, like, and comment on videos. Opting out of YouTube cookies will disable your ability to watch or interact with YouTube videos.\nCookie Policy\nTerms and Conditions\nConsent to cookies from provider YouTube\nVimeo\nVimeo is a video hosting, sharing, and services platform focused on the delivery of video. Opting out of Vimeo cookies will disable your ability to watch or interact with Vimeo videos.\nConsent to cookies from provider Vimeo\nAdvertising Cookies\nThese cookies serve ads that are relevant to your interests. You may freely choose to accept or decline these cookies at any time. Note that certain functionality that these third parties make available may be impacted if you do not accept these cookies.\nConsent to all Advertising Cookies\nAddThis\nGoogle Analytics is a web analytics service offered by Google that tracks and reports website traffic.\nCookie Information\nConsent to cookies from provider AddThis\nLinkedIn\nLinkedIn is an employment-oriented social networking service. We use the Apply with LinkedIn feature to allow you to apply for jobs using your LinkedIn profile. Opting out of LinkedIn cookies will disable your ability to use Apply with LinkedIn.\nCookie Table\nConsent to cookies from provider LinkedIn\nConfirm My Choices",
   "posted_at": "",
   "source": "sitemap",
   "department": "",
@@ -159001,7 +159319,7 @@
   "company_site": "https://www.vistra.com/careers",
   "first_seen": "2026-11-17T16:12:31+00:00",
   "is_new": false,
-  "last_seen": "2026-11-30T09:55:18+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": {
    "soc4": "2421",
    "matched_title": "Accountant",
@@ -159024,9 +159342,7 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null,
-  "closed": true,
-  "closed_at": "2026-11-30T23:06:48+00:00"
+  "crack_it": null
  },
  {
   "id": "70f08ae699b8dd4e",
@@ -159365,7 +159681,7 @@
   "company_site": "https://www.aioinissaydowa.eu/careers/",
   "first_seen": "2026-11-18T16:55:00+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -159991,7 +160307,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "cf8a317d880af86f",
@@ -160046,7 +160364,7 @@
   "company_site": "https://www.tudublin.ie/explore/jobs-at-tu-dublin/",
   "first_seen": "2026-11-25T02:45:20+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -160633,7 +160951,7 @@
   "company_site": "https://jobs.iqvia.com/",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -160940,7 +161258,7 @@
   "company_site": "https://jobs.fidelity.com/",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -163583,7 +163901,7 @@
   "company_site": "https://workday.wd5.myworkdayjobs.com/Workday",
   "first_seen": "2026-11-02T20:27:57+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -164300,7 +164618,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-11-05T11:49:51+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -165417,7 +165735,7 @@
   "company_site": "",
   "first_seen": "2026-11-23T22:53:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -166250,7 +166568,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -166320,7 +166638,7 @@
   "company_site": "https://www.sigmarrecruitment.com/job-search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -167026,7 +167344,7 @@
   "company_site": "https://expleo.com/global/en/careers/",
   "first_seen": "2026-09-11T13:01:40+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -168327,7 +168645,7 @@
   "company_site": "",
   "first_seen": "2026-10-21T17:47:24+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -169783,7 +170101,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -169861,7 +170179,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -170016,7 +170334,7 @@
   "company_site": "https://stripe.com/jobs",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -171030,7 +171348,7 @@
   "company_site": "https://life-careers.com/search-jobs",
   "first_seen": "2026-11-27T22:47:23+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -171202,6 +171520,79 @@
   "crack_it": null
  },
  {
+  "id": "cd40435130449104",
+  "title": "Bus Éireann",
+  "company": "CIÉ Group (Irish Rail, Dublin Bus, Bus Éireann)",
+  "location": "Waterford Operations",
+  "url": "https://careers.buseireann.ie/job/service-delivery-manager-waterford-operations-6098501",
+  "description": "Back to job search\nLocation\nWaterford\nDiscipline:\nCorporate & Support\nJob type:\nReplacement\nContact name:\nSylvia\nContact email:\nsouthrecruitment@buseireann.ie\nJob ref:\n011241\nExpiry date:\n09 Dec 2026 17:00\nBus Éireann is Ireland’s national bus company, delivering public transport services nationwide and playing a key role in connecting communities, supporting economic activity and facilitating mobility across Ireland. With a strong focus on safety, customer service, reliability, accessibility and sustainability, Bus Éireann is committed to delivering high-quality transport services while contributing to the development of a more connected and sustainable Ireland.\nAs Ireland’s largest public transport operator, we are entering an exciting period of growth, innovation and transformation, with significant investment in our fleet, services, infrastructure, technology and people. We are committed to delivering an excellent customer experience, supporting the communities we serve and contributing to Ireland’s transition to a more sustainable transport future.\nWith over 3,500 employees operating across a diverse range of locations and functions, Bus Éireann offers a dynamic and rewarding environment in which to develop your career, make a meaningful contribution and be part of shaping the future of public transport in Ireland.\nWe are seeking to hire an experienced Service Delivery Manager to join our Waterford Area Management Team. In this key leadership role, you will be responsible for overseeing all aspects of Bus Éireann’s road passenger service operations within the Waterford depot, ensuring delivery in line with agreed KPIs, contract obligations, and company standards.\nThis role is pivotal in fostering and maintaining a strong safety-first culture, driving continuous improvement in safety systems, procedures, and reporting. Reporting directly to the Senior Regional Operations Manager, the Service Delivery Manager works collaboratively with People Operations Managers and other members of the Regional Team to ensure efficient service delivery and staff management.\nThis position includes direct line management of Supervisors across designated locations.\nFull role profile available here:\nrole profile\nBehavioural competencies available here:\nbehavioural competencies\nApply Now Save this job\nAdministrator, Vetting Department, Dublin.\nJob location:\nJob salary: 31,920\nAs a member of Bus Éireann’s Vetting and Child ...\nSenior Coordinator, Employee Services, Cork\nJob location: Cork\nJob salary: 57236 to 999999\nThe Senior Coordinator plays a pivotal role in ...\nService Delivery Manager, Waterford Operations\nJob location: Waterford\nBus Éireann is Ireland’s national bus company, ...\nBy submitting your details you agree to our\nT&Cs",
+  "posted_at": "",
+  "source": "joblinks",
+  "department": "",
+  "employment_type": "",
+  "sponsorship": null,
+  "salary_eur": null,
+  "permit_route": null,
+  "score": 12,
+  "band": "weak",
+  "breakdown": [
+   {
+    "label": "Role fit",
+    "points": 0,
+    "note": "This job title is not one your CV qualifies you for — capped accordingly"
+   },
+   {
+    "label": "Early careers",
+    "points": 0,
+    "note": "No graduate/junior/internship signal"
+   },
+   {
+    "label": "Tools you have",
+    "points": 0,
+    "note": "Names none of the tools you actually use"
+   },
+   {
+    "label": "How you already work",
+    "points": 1,
+    "note": "Mentions kpis — the way you worked at TCS"
+   },
+   {
+    "label": "Industry fit",
+    "points": 0,
+    "note": "Not in insurance, finance or operations"
+   },
+   {
+    "label": "Location",
+    "points": 10,
+    "note": "Dublin"
+   },
+   {
+    "label": "Sponsorship",
+    "points": 1,
+    "note": "Sponsorship not established either way"
+   }
+  ],
+  "sponsor_tier": 1,
+  "permits": 0,
+  "company_site": "https://www.cie.ie/Careers",
+  "first_seen": "2026-12-05T04:53:28+00:00",
+  "is_new": true,
+  "last_seen": "2026-12-05T04:53:28+00:00",
+  "csol": null,
+  "eligibility": "blocked",
+  "eligibility_reasons": [
+   {
+    "code": "field",
+    "detail": "not her line of work",
+    "quote": "Bus Éireann"
+   }
+  ],
+  "eligibility_flags": [],
+  "eligibility_bonuses": [],
+  "bpo": false,
+  "crack_it": null
+ },
+ {
   "id": "101c0128784f01ed",
   "title": "Applicant Data Statement",
   "company": "Three Ireland",
@@ -171254,7 +171645,7 @@
   "company_site": "https://www.three.ie/careers",
   "first_seen": "2026-09-01T22:41:03+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -171700,7 +172091,7 @@
   "company_site": "https://www.letsgetchecked.com/careers",
   "first_seen": "2026-09-05T00:44:47+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -171914,7 +172305,7 @@
   "company_site": "https://www.wayflyer.com/careers",
   "first_seen": "2026-09-11T13:01:40+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -171997,7 +172388,7 @@
   "company_site": "https://www.wayflyer.com/careers",
   "first_seen": "2026-09-11T13:01:40+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -175454,7 +175845,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-03T16:16:49+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -175547,7 +175938,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-11-04T18:10:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -178238,14 +178629,14 @@
   "company": "CIÉ Group (Irish Rail, Dublin Bus, Bus Éireann)",
   "location": "",
   "url": "https://careers.buseireann.ie/job/regional-hr-delivery-manager-east-6022636",
-  "description": "Back to job search\nLocation\nDublin\nDiscipline:\nCorporate & Support\nJob type:\nReplacement\nJob ref:\n010761\nExpiry date:\n13 Dec 2026 23:59\nAn exciting opportunity has arisen to join our team as HR Manager – Eastern Region.\nReporting to the Strategic Workforce Planning & Recruitment Senior Manager, the successful candidate will lead a small team in delivering a comprehensive and high-quality range of HR services across the Eastern Region.\nThe HR Manager will play a key role in promoting and maintaining high standards of people management, providing expert advice, guidance and support to Regional and Local Management across all aspects of HR. The role will also be responsible for developing and implementing a robust annual People Plan for the region, ensuring the effective coordination and delivery of agreed HR and recruitment priorities.\nWorking closely with Regional and Local Management, the successful candidate will build strong, collaborative partnerships and ensure HR services are aligned with organisational priorities and evolving business needs.\nThis is an excellent opportunity for an experienced HR professional to make a meaningful contribution to the region’s people strategy, support organisational performance, and drive positive employee outcomes.\nFor the role profile please click here\nFor role competencies click here\nApply Now Save this job\nHeavy Vehicle Mechanic - Galway\nJob location: Galway\nReporting to the Garage Supervisor, the purpose...\nSenior Administrator, Travel Information, Broadstone.\nJob location:\nJob salary: €41826.47\nAs a member of Bus Éireann’s Travel Information...\nAdministrator, Real Time Customer Support, Cork\nJob location: Cork\nJob salary: €31,920.20\nReal time customer support role is to su...\nBy submitting your details you agree to our\nT&Cs",
+  "description": "Back to job search\nLocation\nDublin\nDiscipline:\nCorporate & Support\nJob type:\nReplacement\nJob ref:\n010761\nExpiry date:\n13 Dec 2026 23:59\nAn exciting opportunity has arisen to join our team as HR Manager – Eastern Region.\nReporting to the Strategic Workforce Planning & Recruitment Senior Manager, the successful candidate will lead a small team in delivering a comprehensive and high-quality range of HR services across the Eastern Region.\nThe HR Manager will play a key role in promoting and maintaining high standards of people management, providing expert advice, guidance and support to Regional and Local Management across all aspects of HR. The role will also be responsible for developing and implementing a robust annual People Plan for the region, ensuring the effective coordination and delivery of agreed HR and recruitment priorities.\nWorking closely with Regional and Local Management, the successful candidate will build strong, collaborative partnerships and ensure HR services are aligned with organisational priorities and evolving business needs.\nThis is an excellent opportunity for an experienced HR professional to make a meaningful contribution to the region’s people strategy, support organisational performance, and drive positive employee outcomes.\nFor the role profile please click here\nFor role competencies click here\nApply Now Save this job\nAdministrator, Vetting Department, Dublin.\nJob location:\nJob salary: 31,920\nAs a member of Bus Éireann’s Vetting and Child ...\nSenior Coordinator, Employee Services, Cork\nJob location: Cork\nJob salary: 57236 to 999999\nThe Senior Coordinator plays a pivotal role in ...\nService Delivery Manager, Waterford Operations\nJob location: Waterford\nBus Éireann is Ireland’s national bus company, ...\nBy submitting your details you agree to our\nT&Cs",
   "posted_at": "",
   "source": "joblinks",
   "department": "",
   "employment_type": "",
   "sponsorship": null,
-  "salary_eur": 41826,
-  "permit_route": "critical_skills",
+  "salary_eur": null,
+  "permit_route": null,
   "score": 11,
   "band": "weak",
   "breakdown": [
@@ -178285,7 +178676,7 @@
   "company_site": "https://www.cie.ie/Careers",
   "first_seen": "2026-11-24T06:41:11+00:00",
   "is_new": false,
-  "last_seen": "2026-11-26T03:25:24+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -178303,9 +178694,7 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null,
-  "closed": true,
-  "closed_at": "2026-11-27T22:47:23+00:00"
+  "crack_it": null
  },
  {
   "id": "c243ab995e65ef96",
@@ -178673,7 +179062,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "5dc5026b7d31d70b",
@@ -178874,7 +179265,7 @@
   "company_site": "https://www.sse.com/careers/",
   "first_seen": "2026-11-27T22:47:23+00:00",
   "is_new": false,
-  "last_seen": "2026-11-28T21:15:55+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -179308,7 +179699,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -179376,7 +179767,7 @@
   "company_site": "https://www.hse.ie/eng/careers/",
   "first_seen": "2026-12-04T16:40:58+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -180145,86 +180536,6 @@
   "bpo": false
  },
  {
-  "id": "fd6f602e44cc8379",
-  "title": "RETAIL ASSISTANT",
-  "company": "Primark / Penneys",
-  "location": "Drogheda, ie",
-  "url": "https://jobs.smartrecruiters.com/Primark / Penneys/744000155995013",
-  "description": "Because you make the difference \n Here at Primark, we love to do things our way. Because we help our customers keep up with high fashion at affordable prices. We do everything with passion, high standards and care around here. And if that sounds like you, join us as a Retail Assistant.\n\n Because you matter \n People are at the heart of what we do, so it’s essential that we provide you with the right environment to perform at your very best. We offer benefits that put you first:\n Salary: we offer a competitive salary €14.65 per hour plus premium Sunday rate\n Balance: Enjoy flexibility with accommodating shifts\n Pension: Secure your future with our generous pension scheme\n Discounts: Use your in-store employee discount across our fabulous range\n Support: Explore our well-being initiatives and employee assistance programme.\n Holiday: Enjoy generous holidays, based on your hours\n Opportunity to progress your career internationally\n\n \n We are looking to hire Christmas Temporary Team Members who are fully flexible and available to work during our busiest trading periods, including:\n\n Late-night shifts on Thursdays and Fridays \n Weekends \n Bank Holidays \n \n\n What will I be doing? \n As a Retail Assistant, you’ll be making our customer’s day, every day. Here’s what this looks like in action:\n Providing customers with an amazing experience as you help them with things like sizes or styles, purchases, or returns\n Setting up a good-looking shop floor with full shelves, tidy fitting rooms and all the latest fashions, as well as keeping a tidy and well-organised stockroom\n Delivering a fast, friendly, efficient experience at till points, processing queries, voids, and returns.\n Receiving, unpacking and checking off new deliveries. Getting our products on to the shop floor and ensuring they’re all correctly priced - all while making sure everything meets our high standards\n \n\n Who you are:\n We love to delight our customers with amazing in store experiences and that starts with you! Here’s what we need:\n You’re passionate about people and creating those amazing experiences\n You’re honest, a strong communicator who can also listen, share ideas and get involved where needed\n You’ve got good organisational skills and attention to detail\n You’re a team player with high levels of motivation, a positive attitude and willingness to learn\n You’re interested in fashion and the latest looks\n Ideally, you’ve got some experience working within a busy retail environment\n To join us, apply today! \n \n Our fashion isn’t one-size-fits-all and neither is our culture. Primark promotes equal employment opportunity, we strive to create an inclusive workplace where people can be themselves, access opportunities and thrive together.\n #LI-DNI",
-  "posted_at": "2026-10-16T13:20:34.501Z",
-  "source": "smartrecruiters",
-  "department": "",
-  "employment_type": "Part-time",
-  "sponsorship": null,
-  "salary_eur": 28392,
-  "permit_route": "below_threshold",
-  "score": 10,
-  "band": "weak",
-  "breakdown": [
-   {
-    "label": "Role fit",
-    "points": 0,
-    "note": "This job title is not one your CV qualifies you for — capped accordingly"
-   },
-   {
-    "label": "Early careers",
-    "points": 0,
-    "note": "No graduate/junior/internship signal"
-   },
-   {
-    "label": "Tools you have",
-    "points": 0,
-    "note": "Names none of the tools you actually use"
-   },
-   {
-    "label": "How you already work",
-    "points": 1,
-    "note": "Mentions attention to detail — the way you worked at TCS"
-   },
-   {
-    "label": "Industry fit",
-    "points": 0,
-    "note": "Not in insurance, finance or operations"
-   },
-   {
-    "label": "Location",
-    "points": 0,
-    "note": "Location unclear"
-   },
-   {
-    "label": "Sponsorship",
-    "points": 6,
-    "note": "Issued 1 employment permit(s) this year"
-   },
-   {
-    "label": "Shift work",
-    "points": 3,
-    "note": "Shift pattern - you already did a year of permanent nights"
-   }
-  ],
-  "sponsor_tier": 3,
-  "permits": 1,
-  "company_site": "https://careers.primark.com/en/location/ireland-jobs/30423/2963597/2",
-  "first_seen": "2026-10-16T14:25:32+00:00",
-  "is_new": false,
-  "last_seen": "2026-10-21T01:55:58+00:00",
-  "csol": null,
-  "eligibility": "blocked",
-  "eligibility_reasons": [
-   {
-    "code": "field",
-    "detail": "sales or retail role",
-    "quote": "RETAIL ASSISTANT"
-   }
-  ],
-  "eligibility_flags": [],
-  "eligibility_bonuses": [],
-  "crack_it": null,
-  "closed": true,
-  "closed_at": "2026-10-21T06:52:55+00:00",
-  "bpo": false
- },
- {
   "id": "eefdeca24c6e3df1",
   "title": "Technical Writer/Civil Engineer",
   "company": "Ward & Burke",
@@ -180627,7 +180938,7 @@
   "company_site": "",
   "first_seen": "2026-10-27T18:31:09+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -181795,7 +182106,7 @@
   "company_site": "",
   "first_seen": "2026-11-20T18:58:59+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -181956,7 +182267,9 @@
   "eligibility_flags": [],
   "eligibility_bonuses": [],
   "bpo": false,
-  "crack_it": null
+  "crack_it": null,
+  "closed": true,
+  "closed_at": "2026-12-05T04:53:28+00:00"
  },
  {
   "id": "eb1831cc7176e414",
@@ -182086,7 +182399,7 @@
   "company_site": "https://jobs.citi.com/location/dublin-jobs/287/2963597-7521314-7778677-2964574/4",
   "first_seen": "2026-12-02T09:42:28+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -182154,7 +182467,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -182227,7 +182540,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -182295,7 +182608,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -182363,7 +182676,7 @@
   "company_site": "https://www.ibm.com/careers/search",
   "first_seen": "2026-12-04T08:03:05+00:00",
   "is_new": true,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -182436,7 +182749,7 @@
   "company_site": "",
   "first_seen": "2026-12-03T12:12:25+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -183022,7 +183335,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -183110,7 +183423,7 @@
   "company_site": "https://www.wayflyer.com/careers",
   "first_seen": "2026-10-07T17:43:20+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -183597,7 +183910,7 @@
   "company_site": "",
   "first_seen": "2026-11-13T03:00:36+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -183680,7 +183993,7 @@
   "company_site": "https://www.version1.com/careers",
   "first_seen": "2026-11-16T17:06:37+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -183763,7 +184076,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-09-04T11:19:10+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "blocked",
   "eligibility_reasons": [
@@ -184224,7 +184537,7 @@
   "company_site": "https://www.aig.com/careers",
   "first_seen": "2026-09-04T11:19:10+00:00",
   "is_new": false,
-  "last_seen": "2026-12-04T23:41:06+00:00",
+  "last_seen": "2026-12-05T04:53:28+00:00",
   "csol": null,
   "eligibility": "eligible",
   "eligibility_reasons": [],
