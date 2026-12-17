@@ -1,20 +1,26 @@
 {
- "last_run": "2026-12-16T19:01:54+00:00",
+ "last_run": "2026-12-17T01:01:16+00:00",
  "companies_total": 373,
  "companies_scanned": 177,
- "boards_failed": 0,
- "raw_postings": 13189,
- "relevant_jobs": 2354,
+ "boards_failed": 1,
+ "raw_postings": 11960,
+ "relevant_jobs": 2329,
  "min_score": 10,
- "new_this_run": 88,
+ "new_this_run": 67,
  "by_band": {
-  "excellent": 66,
-  "strong": 119,
-  "decent": 165,
-  "stretch": 289,
-  "weak": 1715
+  "excellent": 65,
+  "strong": 115,
+  "decent": 164,
+  "stretch": 283,
+  "weak": 1702
  },
- "top_errors": [],
+ "top_errors": [
+  {
+   "company": "JPMorganChase Dublin",
+   "ats": "oraclecloud",
+   "error": "HTTP Error 302: Moved Temporarily"
+  }
+ ],
  "bpo_feeds": {
   "Teleperformance Ireland (TP)": {
    "fetched": 2,
@@ -39,7 +45,7 @@
    "dropped": {}
   },
   "TELUS Digital": {
-   "fetched": 11,
+   "fetched": 12,
    "dropped": {}
   },
   "Genpact Ireland": {
@@ -49,16 +55,16 @@
    }
   },
   "Concentrix Ireland": {
-   "fetched": 434,
+   "fetched": 435,
    "dropped": {
     "senior role": 1,
-    "not in Ireland": 433
+    "not in Ireland": 434
    }
   },
   "DXC Technology Ireland": {
-   "fetched": 193,
+   "fetched": 194,
    "dropped": {
-    "not in Ireland": 192,
+    "not in Ireland": 193,
     "senior role": 1
    }
   },
@@ -79,15 +85,15 @@
    }
   },
   "HCLTech Ireland": {
-   "fetched": 40,
+   "fetched": 39,
    "dropped": {
-    "not in Ireland": 40
+    "not in Ireland": 39
    }
   },
   "Sutherland Ireland": {
    "fetched": 44,
    "dropped": {
-    "not in Ireland": 88
+    "not in Ireland": 87
    }
   },
   "EXL Service Ireland": {
@@ -109,9 +115,9 @@
    }
   },
   "TCS Ireland": {
-   "fetched": 18,
+   "fetched": 14,
    "dropped": {
-    "senior role": 7
+    "senior role": 6
    }
   },
   "Version 1": {
